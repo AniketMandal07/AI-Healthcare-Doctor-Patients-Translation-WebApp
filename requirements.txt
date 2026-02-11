@@ -1,0 +1,10 @@
+
+langchain 
+langchain-groq 
+fastapi 
+uvicorn 
+pymongo 
+python-multipart
+openai-whisper
+streamlit 
+torch
